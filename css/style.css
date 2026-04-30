@@ -17,3 +17,26 @@ html {
 h1 {
   margin: 0; /*overwrite the normalize value*/
 }
+
+/* CSS Variables */
+:root {
+  /* ### Spacing ### */
+  --space-0: 0px;
+  --space-100: 8px;
+  --space-200: 16px;
+  --space-300: 24px;
+  --space-400: 32px;
+  --space-500: 40px;
+  --space-1300: 104px;
+  --space-1700: 136px;
+
+  /* ### Colors ### */
+  --white: #ffffff;
+  --black: #000000;
+
+  --orange: #fc7614;
+
+  --grey-950: #131518;
+  --grey-900: #262e38;
+  --grey-500: #969fad;
+}
