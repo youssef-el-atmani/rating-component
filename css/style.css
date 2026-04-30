@@ -8,3 +8,12 @@ html {
 *::after {
   box-sizing: inherit;
 }
+
+/* Reset spacing */
+* {
+  padding: 0;
+}
+
+h1 {
+  margin: 0; /*overwrite the normalize value*/
+}
