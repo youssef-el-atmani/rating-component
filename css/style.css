@@ -1,5 +1,235 @@
-@import url("css-dependencies.css");
+/* CSS Variables */
+:root {
+  /* ### Spacing ### */
+  --space-0: 0px;
+  --space-100: 8px;
+  --space-200: 16px;
+  --space-300: 24px;
+  --space-400: 32px;
+  --space-500: 40px;
+  --space-1300: 104px;
+  --space-1700: 136px;
+
+  /* ### Colors ### */
+  --white: #ffffff;
+  --black: #000000;
+
+  --orange: #fc7614;
+
+  --grey-950: #131518;
+  --grey-900: #262e38;
+  --grey-500: #969fad;
+}
+
+/* Fonts Classes */
+.text-preset-1 {
+  font-size: 28px;
+  font-weight: bold;
+  line-height: 35px;
+  letter-spacing: 0px;
+}
+
+.text-preset-2 {
+  font-size: 24px;
+  font-weight: bold;
+  line-height: 30px;
+  letter-spacing: 0px;
+}
+
+.text-preset-3 {
+  font-size: 16px;
+  font-weight: bold;
+  line-height: 24px;
+  letter-spacing: 0.2px;
+}
+
+.text-preset-4-bold {
+  font-size: 15px;
+  font-weight: bold;
+  line-height: 19px;
+  letter-spacing: 2px;
+}
+
+.text-preset-4-regular {
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 24px;
+  letter-spacing: 0px;
+}
+
+.text-preset-5-bold {
+  font-size: 14px;
+  font-weight: bold;
+  line-height: 18px;
+  letter-spacing: 1.87px;
+}
+
+.text-preset-5-semibold {
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 24px;
+  letter-spacing: 0.17px;
+}
+
+.text-preset-5-regular {
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 22px;
+  letter-spacing: 0px;
+}
+
+/* || Start Custom Styling ######################################## */
+
+/* Alternative Box Model */
+html {
+  box-sizing: border-box;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: inherit;
+}
+
+* {
+  padding: 0;
+  margin: 0;
+}
 
 body {
   font-family: "Overpass", sans-serif;
+  background-color: var(--grey-950);
+  min-height: 100vh;
+  padding: var(--space-300);
+  display: flex;
+  flex-direction: column;
+}
+main {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* || General Container */
+.container {
+  max-width: 327px;
+  background-image: linear-gradient(to bottom, #232a34, #181e27);
+  /* padding: var(--space-300); */
+  border-radius: 24px;
+  margin: auto;
+}
+
+/* || Rating State */
+.rating-state {
+  padding: 28.5px 24px;
+}
+
+/* || star icon */
+.star-icon {
+  padding: 13px;
+  border-radius: 50%;
+  background-color: var(--grey-900);
+  display: block;
+  margin-bottom: var(--space-300);
+}
+
+/* || h2 */
+h2 {
+  color: var(--white);
+  margin-bottom: var(--space-200);
+}
+
+/* || p */
+p {
+  color: var(--grey-500);
+  margin-bottom: var(--space-200);
+}
+
+/* || Rating Section */
+.rating-section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: var(--space-400);
+}
+
+.rating-btn {
+  color: var(--grey-500);
+  font: inherit;
+  width: 39px;
+  height: 39px;
+  border-radius: 50%;
+  border: none;
+  background-color: var(--grey-900);
+}
+
+.rating-btn:hover,
+.rating-btn:focus {
+  cursor: pointer;
+  background-color: var(--white);
+  color: var(--grey-900);
+}
+
+/* || Submit Button */
+.submit-btn {
+  width: 100%;
+  text-transform: uppercase;
+  border: none;
+  padding: 12px;
+  border-radius: 22px;
+  color: var(--grey-950);
+  background-color: var(--orange);
+}
+
+.submit-btn:hover,
+.submit-btn:focus {
+  cursor: pointer;
+  background-color: var(--white);
+}
+
+/* || Thanking state */
+.thanks-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 36px 24px;
+}
+.thanks-state {
+  text-align: center;
+}
+.thanks-text {
+  margin-bottom: 0;
+}
+
+.user-rating-text {
+  background-color: var(--grey-900);
+  color: var(--orange);
+  padding: 6px 12px;
+  border-radius: 22px;
+  margin-block: 24px;
+}
+
+/* || Wide screens */
+@media (width > 375px) {
+  .container {
+    max-width: 412px;
+  }
+
+  .rating-state {
+    padding: 34px 30px;
+  }
+  .rating-btn {
+    width: 51px;
+    height: 51px;
+  }
+
+  .thanks-state {
+    padding: 45px 36px;
+  }
+}
+
+/* || footer */
+footer {
+  color: var(--grey-500);
 }
